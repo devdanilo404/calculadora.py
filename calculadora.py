@@ -33,7 +33,7 @@ while True:
     if conta2 == 0:
         print('nao e possivel dividir por 0')
     elif conta2 != 0:
-        dividir = conta // conta2
+        dividir = conta / conta2
         print(f'deu {dividir:.2f}')
     if conta2 == 0 or conta == 0:
         print('nao e possivel dividir por 0')
@@ -51,7 +51,7 @@ while True:
      raiz = conta ** 0.5
      print(f'deu {raiz}')
  elif escolha == 7:
-    porcentagem =  (conta % conta2) / 100
+    porcentagem =  (conta * conta2) / 100
     print(f'{conta} de {conta2}  e igual a :{porcentagem}')
  elif escolha == 8:
     exponenciar = conta ** conta2
@@ -66,6 +66,6 @@ while True:
      euro = conta / 6.8
      dolar = conta / 5.68
      print(f'com R${conta} voce pode comprar ¢{euro:.2f} euros, ou ${dolar:.2f} dolares')
- print('obrigado por testar')
- print('calculadora fechada')
- sleep(4)
+print('obrigado por testar')
+print('calculadora fechada')
+sleep(4)
